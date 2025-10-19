@@ -1,0 +1,407 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Explore the ethical implications of genetically modified organisms (GMOs). Learn about health impacts, environmental concerns, and societal perspectives on biotechnology.">
+        <meta name="keywords" content="GMO, genetically modified organisms, ethics, biotechnology, food science, agriculture">
+        <meta name="author" content="GMO Ethics Education">
+        <title>GMO Ethics Education - Understanding the Ethical Implications</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <a class="skip-link" href="#home">Skip to content</a>
+        <nav class="nav">
+            <div class="container nav-content">
+                <div class="nav-brand">GMO Ethics</div>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#topics">Topics</a></li>
+                    <li><a href="#learn">Learn</a></li>
+                    <li><a href="#perspectives">Perspectives</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </nav>
+
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Understanding the Ethical Implications of GMOs</h1>
+                    <p class="hero-description">
+                        Explore the complex intersection of science, ethics, and society in genetic modification technology.
+                        Learn about health impacts, environmental considerations, corporate control, and the future of food through
+                        evidence-based information from scientific organizations and regulatory bodies worldwide.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#topics" class="btn btn-primary show-section">Start Learning</a>
+                        <a href="#resources" class="btn btn-secondary show-section">View Resources</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="intro">
+            <div class="container">
+                <div class="intro-content">
+                    <h2 class="section-title">What Are GMOs?</h2>
+                    <p class="intro-text">
+                        Genetically Modified Organisms (GMOs) are living organisms whose genetic material has been artificially
+                        manipulated in a laboratory through genetic engineering. This creates combinations of plant, animal,
+                        bacteria, and virus genes that do not occur in nature or through traditional crossbreeding methods.
+                        GMOs are developed to enhance desirable traits such as pest resistance, drought tolerance, or improved
+                        nutritional content, and undergo extensive regulatory review before commercial release.
+                    </p>
+                    <div class="detailed-explanation">
+                        <p><strong>Trivia:</strong> The first GMO was created in 1973 by Herbert Boyer and Stanley Cohen, who inserted DNA from one bacterium into another, marking the birth of recombinant DNA technology.</p>
+                        <p><strong>Example:</strong> Bt corn produces its own insecticide from a soil bacterium (Bacillus thuringiensis), reducing the need for chemical pesticides and benefiting farmers by lowering production costs.</p>
+                        <p><strong>Fact:</strong> Over 70 countries grow GM crops commercially, covering 190 million hectares worldwide (ISAAA, 2022), with the most common traits being herbicide tolerance and insect resistance.</p>
+                    </div>
+                    <div class="stats">
+                        <div class="stat-card">
+                            <div class="stat-number">90%</div>
+                            <div class="stat-label">of US corn is GMO (USDA, 2023)</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">75%</div>
+                            <div class="stat-label">of processed foods contain GMOs (GMO Compass, 2024)</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">30+</div>
+                            <div class="stat-label">years of GMO research and development</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="topics" class="topics">
+            <div class="container">
+                <h2 class="section-title">Key Topics to Explore</h2>
+                <div class="topic-grid">
+                    <div class="topic-card">
+                        <div class="topic-icon">🏥</div>
+                        <h3 class="topic-title">Human Health</h3>
+                        <p class="topic-description">
+                            Examine the potential health impacts of GMO consumption, including allergenicity, 
+                            nutritional changes, and long-term effects on human biology.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('health')">Learn More</button>
+                    </div>
+
+                    <div class="topic-card">
+                        <div class="topic-icon">🔬</div>
+                        <h3 class="topic-title">Scientific Ethics</h3>
+                        <p class="topic-description">
+                            Explore the ethical boundaries of genetic manipulation, the role of scientific 
+                            responsibility, and the precautionary principle in biotechnology.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('science')">Learn More</button>
+                    </div>
+
+                    <div class="topic-card">
+                        <div class="topic-icon">👥</div>
+                        <h3 class="topic-title">Social Impact</h3>
+                        <p class="topic-description">
+                            Understand how GMOs affect farming communities, food sovereignty, corporate control 
+                            of agriculture, and access to traditional seeds.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('social')">Learn More</button>
+                    </div>
+
+                    <div class="topic-card">
+                        <div class="topic-icon">🌍</div>
+                        <h3 class="topic-title">Environment</h3>
+                        <p class="topic-description">
+                            Investigate environmental concerns including biodiversity loss, pesticide use, 
+                            gene flow to wild species, and ecosystem impacts.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('environment')">Learn More</button>
+                    </div>
+
+                    <div class="topic-card">
+                        <div class="topic-icon">⚖️</div>
+                        <h3 class="topic-title">Policy & Regulation</h3>
+                        <p class="topic-description">
+                            Learn about GMO labeling laws, regulatory frameworks, international trade 
+                            agreements, and consumer rights regarding food transparency.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('policy')">Learn More</button>
+                    </div>
+
+                    <div class="topic-card">
+                        <div class="topic-icon">🌾</div>
+                        <h3 class="topic-title">Global Perspectives</h3>
+                        <p class="topic-description">
+                            Compare how different countries and cultures approach GMOs, from acceptance 
+                            to prohibition, and the role of GMOs in addressing global food security.
+                        </p>
+                        <button class="topic-btn" onclick="openModal('global')">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="learn" class="interactive">
+            <div class="container">
+                <h2 class="section-title">Interactive Learning Modules</h2>
+                <div class="modules">
+                    <div class="module-card">
+                        <h3 class="module-title">Quiz: Test Your Knowledge</h3>
+                        <p class="module-description">Take our interactive quiz to assess your understanding of GMO ethics and science.</p>
+                        <button class="btn btn-primary" onclick="startQuiz()">Start Quiz</button>
+                    </div>
+
+                    <div class="module-card">
+                        <h3 class="module-title">Case Studies</h3>
+                        <p class="module-description">Explore real-world scenarios and ethical dilemmas involving GMO technology.</p>
+                        <button class="btn btn-primary" onclick="showCaseStudies()">View Cases</button>
+                    </div>
+
+                    <div class="module-card">
+                        <h3 class="module-title">Timeline Explorer</h3>
+                        <p class="module-description">Navigate through the history of genetic modification and key milestones.</p>
+                        <button class="btn btn-primary" onclick="showTimeline()">Explore Timeline</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="perspectives" class="perspectives">
+            <div class="container">
+                <h2 class="section-title">Multiple Perspectives</h2>
+                <p class="perspectives-intro">Understanding GMO ethics requires considering viewpoints from various stakeholders.</p>
+                
+                <div class="perspective-tabs">
+                    <button class="tab-btn active" onclick="showPerspective('scientists')">Scientists</button>
+                    <button class="tab-btn" onclick="showPerspective('farmers')">Farmers</button>
+                    <button class="tab-btn" onclick="showPerspective('consumers')">Consumers</button>
+                    <button class="tab-btn" onclick="showPerspective('environmentalists')">Environmentalists</button>
+                    <button class="tab-btn" onclick="showPerspective('industry')">Industry</button>
+                </div>
+
+                <div class="perspective-content">
+                    <div class="perspective-panel active" id="scientists">
+                        <h3>Scientific Community</h3>
+                        <p>Many scientists view GMOs as a powerful tool for addressing global challenges like food security and climate change. They emphasize the rigorous testing and safety assessments that GMO crops undergo before approval (National Academies of Sciences, 2016).</p>
+                        <div class="detailed-explanation">
+                            <p><strong>Trivia:</strong> The first genetically modified food approved for human consumption was the Flavr Savr tomato in 1994, engineered to stay fresh longer and reduce food waste.</p>
+                            <p><strong>Example:</strong> Golden Rice, developed by scientists Ingo Potrykus and Peter Beyer, provides vitamin A to prevent blindness in children in developing countries, potentially saving millions of lives annually.</p>
+                            <p><strong>Fact:</strong> Over 3,000 scientific studies have examined GMO safety, with no evidence of harm in approved products, according to major organizations like WHO, FDA, and NAS.</p>
+                        </div>
+                        <ul>
+                            <li>Potential to increase crop yields and nutritional content (e.g., Golden Rice for vitamin A deficiency)</li>
+                            <li>Decades of research showing safety for human consumption (WHO, 2023)</li>
+                            <li>Tool for developing climate-resistant crops (IPCC, 2022)</li>
+                            <li>Concerns about corporate influence on research (European Commission, 2021)</li>
+                        </ul>
+                    </div>
+
+                    <div class="perspective-panel" id="farmers">
+                        <h3>Farming Communities</h3>
+                        <p>Farmers have mixed views on GMOs. Some appreciate increased yields and reduced pesticide use, while others worry about seed costs, corporate control, and loss of traditional farming practices (FAO, 2022).</p>
+                        <div class="detailed-explanation">
+                            <p><strong>Trivia:</strong> The first genetically modified crop planted commercially was tobacco in 1994, but it was never widely adopted due to market resistance.</p>
+                            <p><strong>Example:</strong> In the US, GMO adoption has increased corn yields by 20-30% since 1996, helping farmers meet growing food demand and reduce losses from pests.</p>
+                            <p><strong>Fact:</strong> Smallholder farmers in developing countries often benefit most from GMOs, as they provide pest resistance without expensive chemical inputs, though seed costs remain a concern.</p>
+                        </div>
+                        <ul>
+                            <li>Reduced crop losses from pests and diseases (e.g., Bt cotton in India reduced pesticide use by 50%)</li>
+                            <li>Concerns about seed patents and dependency (ISAAA, 2023)</li>
+                            <li>Impact on organic and conventional farming coexistence (USDA Organic Standards)</li>
+                            <li>Economic pressures and market access issues (World Bank, 2021)</li>
+                        </ul>
+                    </div>
+
+                    <div class="perspective-panel" id="consumers">
+                        <h3>Consumer Advocates</h3>
+                        <p>Consumer groups emphasize the right to know what's in food through clear labeling. They advocate for transparency, long-term health studies, and precautionary approaches to new technologies (Consumer Reports, 2023).</p>
+                        <div class="detailed-explanation">
+                            <p><strong>Trivia:</strong> The first GMO labeling law in the US was passed in Vermont in 2014, requiring disclosure of genetically engineered ingredients in food.</p>
+                            <p><strong>Example:</strong> In Europe, strict GMO labeling laws require disclosure of any GMO content above 0.9%, giving consumers clear information about their food choices.</p>
+                            <p><strong>Fact:</strong> Over 60 countries worldwide have mandatory GMO labeling requirements, reflecting growing consumer demand for transparency in food production.</p>
+                        </div>
+                        <ul>
+                            <li>Demand for transparent labeling and traceability (USDA National Bioengineered Food Disclosure Standard)</li>
+                            <li>Concerns about long-term health effects (EFSA, 2022)</li>
+                            <li>Right to choose non-GMO alternatives (Non-GMO Project, 2024)</li>
+                            <li>Questions about allergenicity and nutrition (American Academy of Allergy, Asthma & Immunology)</li>
+                        </ul>
+                    </div>
+
+                    <div class="perspective-panel" id="environmentalists">
+                        <h3>Environmental Groups</h3>
+                        <p>Environmental organizations often express concerns about GMOs' impact on biodiversity, ecosystem health, and the potential for unintended consequences in natural systems (Union of Concerned Scientists, 2023).</p>
+                        <div class="detailed-explanation">
+                            <p><strong>Trivia:</strong> The first documented case of GMO gene flow occurred in 2001 when transgenes from GM canola were found in wild populations in Canada.</p>
+                            <p><strong>Example:</strong> Bt toxin from GM crops has been detected in soil and waterways, potentially affecting non-target organisms like earthworms and aquatic insects.</p>
+                            <p><strong>Fact:</strong> Some studies show that glyphosate-resistant weeds have evolved resistance to herbicides, leading to increased chemical use in areas with heavy GMO adoption.</p>
+                        </div>
+                        <ul>
+                            <li>Risks of genetic contamination of wild species (e.g., gene flow to non-target plants)</li>
+                            <li>Impact on beneficial insects and soil health (e.g., effects on monarch butterflies)</li>
+                            <li>Increased herbicide use with some GMO crops (e.g., glyphosate-resistant varieties)</li>
+                            <li>Potential benefits for reducing agricultural footprint (e.g., conservation tillage)</li>
+                        </ul>
+                    </div>
+
+                    <div class="perspective-panel" id="industry">
+                        <h3>Biotechnology Industry</h3>
+                        <p>The biotech industry promotes GMOs as essential for feeding a growing global population and adapting agriculture to climate change, while investing heavily in research and development (ISAAA, 2023).</p>
+                        <div class="detailed-explanation">
+                            <p><strong>Trivia:</strong> The first commercial GMO product was Monsanto's Roundup Ready soybean, introduced in 1996, which revolutionized weed control in agriculture.</p>
+                            <p><strong>Example:</strong> Biotech companies have developed GM crops that reduce the need for water by up to 30%, helping farmers in drought-prone regions like sub-Saharan Africa.</p>
+                            <p><strong>Fact:</strong> The global biotech industry invests over $10 billion annually in R&D, with patents protecting innovations that have led to more than 400 GM crop varieties approved worldwide.</p>
+                        </div>
+                        <ul>
+                            <li>Innovation in crop development and food production (e.g., drought-tolerant maize varieties)</li>
+                            <li>Economic benefits and job creation (e.g., biotech sector employment growth)</li>
+                            <li>Investment in safety testing and regulatory compliance (e.g., multi-year field trials)</li>
+                            <li>Criticism regarding profit motives and market control (e.g., seed patent monopolies)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="resources" class="resources">
+            <div class="container">
+                <h2 class="section-title">Educational Resources</h2>
+                <div class="resource-grid">
+                    <div class="resource-card">
+                        <h3>Scientific Studies</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://nap.nationalacademies.org/" target="_blank" rel="noopener">National Academies of Sciences — reports</a></li>
+                            <li><a href="https://www.who.int/news-room/questions-and-answers/item/food-genetically-modified" target="_blank" rel="noopener">WHO — GM foods Q&amp;A</a></li>
+                            <li><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed — peer-reviewed literature</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Regulatory Information</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.fda.gov/food" target="_blank" rel="noopener">FDA — Food safety &amp; regulation</a></li>
+                            <li><a href="https://www.fao.org/biotechnology/en/" target="_blank" rel="noopener">FAO — biotechnology resources</a></li>
+                            <li><a href="https://ec.europa.eu/food/plant/gmo_en" target="_blank" rel="noopener">European Commission — GMO policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Educational Videos</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.youtube.com/results?search_query=how+genetic+modification+works" target="_blank" rel="noopener">How genetic modification works (videos)</a></li>
+                            <li><a href="https://www.youtube.com/results?search_query=gmo+debate" target="_blank" rel="noopener">GMO debate videos</a></li>
+                            <li><a href="https://www.youtube.com/results?search_query=golden+rice+documentary" target="_blank" rel="noopener">Documentaries on Golden Rice &amp; case studies</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="resource-card">
+                        <h3>Books & Articles</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.goodreads.com/book/show/364409.Tomorrow_s_Table" target="_blank" rel="noopener">"Tomorrow's Table" — Pamela Ronald</a></li>
+                            <li><a href="https://www.scientificamerican.com/search/?q=gmo" target="_blank" rel="noopener">Scientific American — GMO articles</a></li>
+                            <li><a href="https://www.broadinstitute.org/" target="_blank" rel="noopener">Broad Institute — genomics research</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sources">
+            <div class="container">
+                <h2 class="section-title">Sources & Further Reading</h2>
+                <ul class="resource-list">
+                    <li><a href="https://www.who.int/news-room/questions-and-answers/item/food-genetically-modified" target="_blank" rel="noopener">WHO — Genetic modification and food</a></li>
+                    <li><a href="https://www.fda.gov/food" target="_blank" rel="noopener">FDA — Food and Safety</a></li>
+                    <li><a href="https://nap.nationalacademies.org/" target="_blank" rel="noopener">National Academies of Sciences</a></li>
+                    <li><a href="https://www.fao.org/" target="_blank" rel="noopener">FAO — Food and Agriculture Organization</a></li>
+                    <li><a href="https://pubmed.ncbi.nlm.nih.gov/" target="_blank" rel="noopener">PubMed</a></li>
+                </ul>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>GMO Ethics Education</h4>
+                        <p>Providing balanced, evidence-based information about the ethical implications of genetic modification.</p>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a class="show-section" href="#home">Home</a></li>
+                            <li><a class="show-section" href="#topics">Topics</a></li>
+                            <li><a class="show-section" href="#learn">Learn</a></li>
+                            <li><a class="show-section" href="#resources">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <p>Email: <a href="mailto: reianromasanta09@gmail.com">reianromasanta09@gmail.com</a></p>
+                        <p>For educational purposes only</p> 
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 GMO Ethics Education. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        Back to Top Button
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+            ↑
+        </button>
+
+        Modal 
+        <div class="modal" id="topicModal">
+            <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                <button class="modal-close" onclick="closeModal()" aria-label="Close topic modal">&times;</button>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        Quiz Modal 
+        <div class="modal" id="quizModal">
+            <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="quizTitle">
+                <button class="modal-close" onclick="closeQuiz()" aria-label="Close quiz modal">&times;</button>
+                <div id="quizBody"></div>
+            </div>
+        </div>
+
+        <!-- Chatbot Widget -->
+        <div id="chatbot-widget">
+            <button id="chatbot-toggle" aria-label="Open chatbot">
+                <span>💬</span>
+            </button>
+            <div id="chatbot-container" class="chatbot-hidden">
+                <div class="chatbot-header">
+                    <h3>GMO Ethics Assistant</h3>
+                    <button id="chatbot-close" aria-label="Close chatbot">&times;</button>
+                </div>
+                <div id="chatbot-messages" class="chatbot-messages">
+                    <div class="message bot-message">
+                        <p>Hello! I'm here to help you learn about GMO ethics. Ask me anything about genetically modified organisms, their impacts, or related topics!</p>
+                    </div>
+                </div>
+                <div class="chatbot-input-area">
+                    <input type="text" id="chatbot-input" placeholder="Type your question here..." aria-label="Chatbot input">
+                    <button id="chatbot-send" aria-label="Send message">Send</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+        <script src="chatbot.js"></script>
+    </body>
+    </html>
+
